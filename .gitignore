@@ -9,3 +9,4 @@ allure-report/
 .env
 .github/modernize/
 .DS_Store
+history.jsonl
