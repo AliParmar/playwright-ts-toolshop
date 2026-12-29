@@ -4,12 +4,13 @@
   "private": true,
   "type": "commonjs",
   "scripts": {
-    "test": "playwright test",
-    "test:headed": "playwright test --headed",
-    "test:chrome": "playwright test --project=chrome",
-    "test:edge": "playwright test --project=edge",
-    "report": "playwright show-report"
-  },
+  "test": "playwright test",
+  "test:headed": "playwright test --headed",
+  "test:chrome": "playwright test --project=chrome",
+  "test:edge": "playwright test --project=edge",
+  "test:smoke": "playwright test --grep @smoke",
+  "report": "playwright show-report"
+},
   "devDependencies": {
     "@faker-js/faker": "^10.6.0",
     "@playwright/test": "1.57.0",
